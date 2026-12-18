@@ -127,6 +127,7 @@ symbol = "\uE61E"
 format = "[\uE0B6](fg:blue)[$symbol( $version)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
 
 [cpp]
+disabled = false
 symbol = "\uE61D"
 format = "[\uE0B6](fg:blue)[$symbol( $version)](fg:fg0 bg:blue)[\uE0B4](fg:blue) "
 
